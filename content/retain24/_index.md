@@ -6,7 +6,7 @@ description: "Verifierat händelseförlopp om dataintrånget, presentkortens til
 
 # Cyberangrepp mot Retain24 / Awardit
 
-**Rapportversion 1.00 · 30 december 2026**
+**Rapportversion 1.01 · 30 december 2026**
 
 ## Sammanfattning
 
@@ -79,7 +79,78 @@ Källa: [GoGifts driftstatus](https://support.gogift.com/sv/article/3d2e73-retai
 
 ## Ekonomisk påverkan och konsumenter
 
-Retain24:s bedömning, återgiven av kunder, är att kortens värde ska vara bevarat. GoGift uppger att ersättningskoden ska ha samma återstående värde och giltighet. En översikt över faktiska felaktiga inlösen, total försäljningsförlust, incidentkostnad eller ekonomisk skada saknas. Nordstan och Granit anger att de förlänger giltigheten för berörda kort; kontrollera respektive handlares aktuella villkor.
+### Offentliggjorda uppgifter och historiska jämförelsebelopp
+
+| Mått | Belopp | Avgränsning |
+|---|---:|---|
+| Retain 24 Sverige AB, nettoomsättning 2025 | 26,007 mnkr | Juridiska personen, inte värdet på presentkorten. |
+| Retain 24 Sverige AB, total omsättning 2025 | 26,040 mnkr | Inklusive 0,033 mnkr övrig omsättning. |
+| Retain 24 Sverige AB, rörelseresultat 2025 | 12,692 mnkr | Före finansnetto; före intrånget. |
+| Retain 24 Sverige AB, årets resultat 2025 | 0,861 mnkr | Efter bokslutsdispositioner och skatt; före intrånget. |
+| Awardit, Giftcard-segmentets nettoomsättning 2024 | 334,137 mnkr | Hela koncernsegmentet, inte bara Retain24. |
+| Awardit, Giftcard-segmentets EBITA 2024 | 26,568 mnkr | Hela koncernsegmentet. |
+| Awardit, kortfristiga presentkortsskulder 31 december 2024 | 200,621 mnkr | Koncernens redovisade skuld, inte totalvärdet på alla kort som Retain24 tekniskt administrerar; inte dagens saldo. |
+| Awardit, kortfristiga presentkortsskulder 31 december 2023 | 169,926 mnkr | Historisk jämförelse för koncernen. |
+| Awardits köpeskilling för Retain24 vid tillträdet 2019 | 42 mnkr | Historiskt förvärvspris, inte dagens bolagsvärde eller incidentkostnad. |
+| Svensk Handels prognos för svenska julklappsköp 2026 | 25 500 mnkr | Hela julklappsmarknaden, alla slags julklappar; prognos, inte utfallet. |
+
+Källor: [Retain 24 Sverige AB:s bokslut, Allabolag](https://www.allabolag.se/bokslut/retain-24-sverige-ab/johanneshov/datautveckling-systemutveckling-programutveckling/2K22BEKI5YDOJ), [Awardits årsredovisning 2024, not 4, s. 39](https://awardit.com/wp-content/uploads/2025/04/Awardit-Group-AR-2024.pdf#page=40), [Awardits förvärvsmeddelande 1 oktober 2019](https://view.news.eu.nasdaq.com/view?id=b23208a5a7c7fb4853345d4817d390d2e&lang=sv), [Svensk Handels julrapport 2026](https://www.svenskhandel.se/rapporter/hogtider/julrapport-2026/).
+
+Gekås vd uppgav den 16 december att varuhusets normala presentkortsförsäljning i december ligger på miljonbelopp. Någon precis siffra, verifierad förlust eller uppgift om hur stor del som kan tas igen har inte offentliggjorts i den granskade källan. SvD rapporterar den 30 december att Naturkompaniet och Panduro upplevt negativ försäljningspåverkan, men anger inte belopp. [Aftonbladet, 16 december](https://www.aftonbladet.se/nyheter/a/Vx111r/ullareds-vd-om-presentkortskaoset-efter-hackerattacken-mot-retain24), [SvD, 30 december](https://www.svd.se/a/QrxeWR/problem-med-presentkort-efter-it-attack-drar-ut-pa-tiden).
+
+### Modellberäkningar – uttryckligen inte uppmätta skador
+
+**Faktiskt spärrat saldo, missad försäljningsvolym och slutlig incidentkostnad är okända.** Följande räkneexempel visar vad olika antaganden skulle innebära i kronor. Låg/mitten/hög betyder tre valda scenarier, inte statistiska konfidensgränser, verifierade minimi- eller maxbelopp eller en bedömning av vilket utfall som är mest sannolikt. Parametrarna uppdateras när källbelagda data tillkommer.
+
+#### 1. Värde på befintliga presentkort som tillfälligt inte går att använda
+
+| Antagande | Låg | Mitten | Hög |
+|---|---:|---:|---:|
+| Antal berörda kort med kvarstående saldo (antaget) | 100 000 | 500 000 | 1 000 000 |
+| Genomsnittligt kvarstående saldo (antaget) | 300 kr | 500 kr | 700 kr |
+| Beräknat tillfälligt otillgängligt värde | **30 mnkr** | **250 mnkr** | **700 mnkr** |
+
+Formel: antal spärrade kort × genomsnittligt kvarstående saldo. Antal och genomsnitt är valda för känslighetsanalysen och saknar offentlig mätning. Awardits historiska koncernskuld på 200,6 mnkr är bara en jämförelsepunkt; den används inte som en uppskattning av Retain24:s spärrade saldo. Enligt [Awardits produktinformation](https://awardit.com/presentkort/) går intäkterna från handlarens egen presentkortsförsäljning till handlaren medan plattformen administrerar värde och skuld. Spärrat saldo är inte en stöld, ny kostnad eller förlust för konsumenten om värdet bevaras.
+
+#### 2. Störd försäljning av nya presentkort under julhandeln – svensk marknad
+
+Utgångspunkt: Svensk Handels prognos om 25 500 mnkr för svenska julklappsköp 2026. De övriga procentsatserna är **egna illustrativa antaganden**, inte uppmätta marknadsandelar, säsongsdata eller faktisk avbrottsgrad. Modellen omfattar endast julklappsköp i Sverige; annan försäljning och övriga länder ingår inte.
+
+| Antagande eller beräkning | Låg | Mitten | Hög |
+|---|---:|---:|---:|
+| Andel av julklappsbudgeten som annars skulle bli presentkort | 3 % | 5 % | 8 % |
+| Retain24:s andel av denna kortvolym | 10 % | 20 % | 30 % |
+| Andel av planerad kortvolym som hindras av störningen | 40 % | 65 % | 85 % |
+| Hindrad presentkortsförsäljning | **30,6 mnkr** | **165,8 mnkr** | **520,2 mnkr** |
+| Andel som antas bli permanent utebliven försäljning av varor/tjänster hos de berörda handlarna, i stället för förskjutning eller annat betalmedel | 10 % | 25 % | 40 % |
+| Antagen täckningsgrad på denna försäljning | 20 % | 30 % | 40 % |
+| Illustrativt uteblivet täckningsbidrag | **0,6 mnkr** | **12,4 mnkr** | **83,2 mnkr** |
+
+Formler: 25 500 mnkr × presentkortsandel × Retain24-andel × hinderandel; därefter hindrad kortvolym × permanent utebliven försäljningsandel × täckningsgrad. Försäljning av ett kort är ett betalflöde, inte automatiskt omedelbar varuomsättning eller vinst. Kunder kan ha valt andra betalmedel, handlat andra produkter eller återkomma efter återstarten. Försäljningspåverkan kan också uppstå när tidigare kort inte löses in; den ingår inte i denna beräkning och ska inte utan vidare adderas. Faktiska omsättnings- och marginaleffekter för handlarna är okända.
+
+#### 3. Leverantörens intäktsexponering och kostnader för återställning
+
+Retain24:s nettoomsättning 2025 på 26,007 mnkr motsvarar i ett rent linjärt räkneexempel cirka 71 252 kr per kalenderdag, eller cirka 2,07 mnkr under 29 dygn (26,007 × 29/365). Det är ett historiskt jämförelsevärde, **inte** verifierat intäktsbortfall: licens- och andra avtalsintäkter kan löpa vidare, transaktionsvolymen kan vara säsongsberoende och 2026 års omsättning och ersättningsvillkor är okända. Om 20 %, 50 % respektive 80 % av det linjära jämförelsevärdet skulle utebli motsvarar det cirka 0,41, 1,03 respektive 1,65 mnkr. Detta är inte en avgränsning av koncernens möjliga skada.
+
+| Illustrativt kostnadsscenario för arbete under cirka en månad | Låg | Mitten | Hög |
+|---|---:|---:|---:|
+| Leverantör: interna/externa tekniska, forensiska, projekt- och säkerhetsresurser | 6 × 120 h × 1 000 kr/h | 15 × 160 h × 1 400 kr/h | 30 × 200 h × 1 800 kr/h |
+| Beräknat värde på leverantörens arbete | **0,72 mnkr** | **3,36 mnkr** | **10,8 mnkr** |
+| Handlare: berörda verksamheter × extra kundservice-/administrationstimmar per verksamhet × kostnad/timme | 50 × 100 h × 400 kr | 80 × 300 h × 500 kr | 110 × 600 h × 600 kr |
+| Beräknat värde på handlarnas arbete | **2,0 mnkr** | **12,0 mnkr** | **39,6 mnkr** |
+| Sammanlagt illustrativt resursvärde, om arbetet inte överlappar | **2,72 mnkr** | **15,36 mnkr** | **50,4 mnkr** |
+
+Antal resurser, arbetstimmar, verksamheter och timkostnader är egna antaganden och ska inte läsas som uppmätta bemanningsuppgifter eller konsultfakturor. Leverantörens resurser kan omfatta koncernpersonal och externa specialister, inte enbart anställda i det juridiska bolaget Retain 24 Sverige AB. Redan anställd personals arbetstid kan vara omprioriterad snarare än en extra kassakostnad.
+
+Utbytesportalen kan därutöver medföra kostnader för identitetsverifiering, utskick och hantering av ersättningskoder. Räkneexempel: varje 100 000 utbyten kostar 0,5–3 mnkr vid antagen marginalkostnad 5–30 kr per utbyte. Det antagna priset är inte en uppgift om BankID:s faktiska pris. Detta får inte adderas till arbetskostnader om samma hantering redan ingår.
+
+#### 4. Vad är fortfarande ekonomiskt okänt?
+
+Det finns inga verifierade belopp i de granskade källorna för faktisk stöld, bedrägerier, inlösen av äldre koder av obehöriga, kundkompensation, försäkringsersättning, avtalsviten, juridiska kostnader, myndighetssanktioner eller slutlig återställningskostnad. Inte heller antal spärrade kort, verkligt kvarstående saldo, 2026 års transaktionsvolym eller berörda handlares faktiska decemberförsäljning är känt. Inget av scenarierna kan därför användas som en fastställd totalskada. De olika måtten (spärrat saldo, hindrad försäljning, uteblivet täckningsbidrag, intäktsbortfall och resursvärde) får inte summeras till en skadesiffra.
+
+### Konsumenter och kortens värde
+
+Retain24:s bedömning, återgiven av kunder, är att kortens värde ska vara bevarat. GoGift uppger att ersättningskoden ska ha samma återstående värde och giltighet. Nordstan och Granit anger att de förlänger giltigheten för berörda kort; kontrollera respektive handlares aktuella villkor.
 
 Den som berörs bör spara kortet eller det ursprungliga digitala utskicket och invänta instruktioner från utfärdaren. Med anledning av personuppgiftsexponeringen bör kunder vara uppmärksamma på vilseledande meddelanden om kodbyte. [Jula](https://www.jula.se/kundservice/796-information-om-sakerhetsincident-hos-julas-presentkortsleverantor/), [Nordstan](https://www.nordstan.se/sv/artikel/uppdatering-nordstans-presentkort), [Granit](https://help.granit.com/sv-SE/support/solutions/articles/103000005483-viktig-information-om-presentkort), [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus).
 
