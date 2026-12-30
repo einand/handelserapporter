@@ -6,7 +6,7 @@ description: "Verifierat händelseförlopp om dataintrånget, presentkortens til
 
 # Cyberangrepp mot Retain24 / Awardit
 
-**Rapportversion 1.02 · 30 december 2026**
+**Rapportversion 1.03 · 30 december 2026**
 
 ## Sammanfattning
 
@@ -14,7 +14,7 @@ Retain24, som tillhandahåller presentkortssystem inom Awardit, drabbades av ett
 
 Omkring 130 butikskedjor uppges använda Retain24. Detta beskriver leverantörens uppgivna kundbas, inte ett självständigt verifierat antal drabbade kedjor eller dataintrång hos varje kund. Händelsen har påverkat julhandeln i flera länder. [Aftonbladet, 3 december](https://www.aftonbladet.se/minekonomi/a/pMAKqo/presentkort-oanvandbara-efter-hackerattack), [Sveriges Radio, Ekot](https://www.sverigesradio.se/artikel/presentkort-fortsatt-obrukbara-efter-it-attack), [Cash IT](https://status.cash-it.se/).
 
-**Driftstatus:** delvis återställd. Nordstan anger preliminärt januari 2027 för sin presentkortstjänst. Dormy uppger den 30 december att en utbytestjänst planeras att lanseras stegvis i början av januari. Burlöv Center anger preliminärt försäljning den 5 januari och betalning i butik den 15 januari, beroende på tester. Inget exakt datum för full återställning av hela leverantörens system är känt.
+**Driftstatus:** delvis återställd. Nordstan anger preliminärt januari 2027 för sin presentkortstjänst. Dormy uppger den 30 december att en utbytestjänst planeras att lanseras stegvis i början av januari. Burlöv Center anger preliminärt försäljning den 5 januari och betalning i butik den 15 januari, beroende på tester. GoGift anger sedan 30 december januari 2027 för kodbyte, jämfört med december i beskedet 21 december. Cash IT klassificerar fortfarande sin Retain24-integration som Major Outage den 30 december. Inget exakt datum för full återställning av hela leverantörens system är känt.
 
 ## Händelseförlopp
 
@@ -30,6 +30,7 @@ Omkring 130 butikskedjor uppges använda Retain24. Detta beskriver leverantören
 | 17 december | Nordstan flyttar den preliminära återstarten till januari 2027. | [Nordstan](https://www.nordstan.se/sv/artikel/uppdatering-nordstans-presentkort) |
 | 21 december | GoGift publicerar uppdaterad information om kodbyte för berörda varumärken i fem länder. | [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
 | 30 december | Dormy anger stegvis lansering av växlingstjänsten i början av januari. | [Dormy](https://www.dormy.com/sv/information-om-presentkort-pa-dormy) |
+| 30 december | GoGift flyttar prognosen för kodbyte från december till januari 2027. Panduro uppskattar minskad presentkortsförsäljning till cirka 85 procent. | [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus), [SvD](https://www.svd.se/a/QrxeWR/problem-med-presentkort-efter-it-attack-drar-ut-pa-tiden) |
 
 ## Teknisk status och rotorsak
 
@@ -49,7 +50,7 @@ Källor: [Aftonbladet](https://www.aftonbladet.se/minekonomi/a/pMAKqo/presentkor
 
 ## Personuppgifter och myndighetsanmälningar
 
-Jula uppger att obehöriga fått tillgång till personuppgifter för presentkortsköp, inklusive namn, telefonnummer, e-postadresser och hälsningar. Företaget har underrättat identifierade berörda kunder och anmält händelsen till IMY. Betalningsuppgifter uppges inte vara berörda. Blomsterlandet anger att kontaktuppgifter och i vissa fall hälsningar berörs. Interflora har enligt sitt eget besked underrättat berörda kunder den 16 december. Finska Partioaitta uppger att e-postadresser, telefonnummer och hälsningar kan ha exponerats och att ärendet anmälts till finsk tillsynsmyndighet. [Interflora](https://www.interflora.se/presentkort-nedstangt), [Partioaitta](https://www.partioaitta.fi/asiakaspalvelu/lahjakortti/specialhairiotiedote/). Antal berörda personer, mängd kopierad information och eventuellt missbruk är okänt. Något publicerat IMY-beslut har inte verifierats.
+Jula uppger att obehöriga fått tillgång till personuppgifter för presentkortsköp, inklusive namn, telefonnummer, e-postadresser och hälsningar. Företaget har underrättat identifierade berörda kunder och anmält händelsen till IMY. Betalningsuppgifter uppges inte vara berörda. Blomsterlandet anger att kontaktuppgifter och i vissa fall hälsningar berörs. Interflora har enligt sitt eget besked underrättat berörda kunder den 16 december. Finska Partioaitta uppger att e-postadresser, telefonnummer och hälsningar kan ha exponerats och att ärendet anmälts till finsk tillsynsmyndighet. [Interflora](https://www.interflora.se/presentkort-nedstangt), [Partioaitta](https://www.partioaitta.fi/asiakaspalvelu/lahjakortti/specialhairiotiedote/). Granit bekräftar att vissa e-postadresser berörs och uppger att anmälan till IMY gjorts; telefonnummer och hälsningar kan också ha berörts. [Granit](https://help.granit.com/sv-SE/support/solutions/articles/103000005483-viktig-information-om-presentkort). Antal berörda personer, mängd kopierad information och eventuellt missbruk är okänt. Något publicerat IMY-beslut har inte verifierats.
 
 Källor: [Jula](https://www.jula.se/kundservice/796-information-om-sakerhetsincident-hos-julas-presentkortsleverantor/), [Blomsterlandet](https://www.blomsterlandet.se/presentkort/Aktuell-information).
 
@@ -59,7 +60,7 @@ Källor: [Jula](https://www.jula.se/kundservice/796-information-om-sakerhetsinci
 
 **Källnivåer:** K = egen kundinformation; M = individuellt namngiven påverkan i media; G = kort i GoGifts sortiment omfattas. Marknader i kolumnen GoGift avser distributörens landlista, inte en verifiering av att samtliga butiker eller kort i landet är drabbade. Kundbeskedets land anges separat. Avsaknad av ny information är inte bevis på att stopp kvarstår. Datum är senaste belagda uppgift där datum finns; odaterade webbsidor granskade 30/12 2026.
 
-**GoGifts besked 21/12:** digitala kort utgivna före 1/12 och fysiska före 11/12 enligt distributörens definition behöver ersättas. Nya kort från 11/12 anges normalt fungera. Kundernas egna spärrdatum och kanaler kan avvika. Källa: [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus). Detta visar inte att handlarens interna system utsatts för intrång.
+**GoGifts besked 30/12 (uppdaterat från 21/12):** Utbytestjänsten väntas öppna i januari 2027, tidigare prognos december 2026 ([tidigare besked](https://gogift.dixa.help/sv/article/3d2e73-retain24-awardit-driftstatus)). digitala kort utgivna före 1/12 och fysiska före 11/12 enligt distributörens definition behöver ersättas. Nya kort från 11/12 anges normalt fungera. Kundernas egna spärrdatum och kanaler kan avvika. Källa: [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus). Detta visar inte att handlarens interna system utsatts för intrång.
 
 ### Individuell kundtabell
 
@@ -90,7 +91,7 @@ Källor: [Jula](https://www.jula.se/kundservice/796-information-om-sakerhetsinci
 | Gekås Ullared | SE, NO | M · SE | VD bekräftade påverkan 16/12. Senare uppgift om återupptagen funktion i varuhuset behöver verifieras mot kundinformation; omfattning och status för äldre kort okända. | Okänt | Normalt miljonbelopp i december; exakt belopp/förlust okänt. | [Medieuppgift](https://www.aftonbladet.se/nyheter/a/Vx111r/ullareds-vd-om-presentkortskaoset-efter-hackerattacken-mot-retain24); [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
 | GetInspired | NO | G | Äldre kort listade 21/12; individuell aktuell status okänd. | Okänt | Okänt | [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
 | Glitter | SE, NO, FI, DK | G | Äldre kort listade 21/12; individuell aktuell status okänd. | Okänt | Okänt | [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
-| Granit | – | K · SE | Nya digitala kort fungerar enligt besked 15/12; äldre kort spärrade, fysisk försäljning då pausad. | Personuppgifter kan ha berörts. | Okänt | [Kundbesked](https://help.granit.com/sv-SE/support/solutions/articles/103000005483-viktig-information-om-presentkort) |
+| Granit | – | K · SE | Nya digitala kort fungerar enligt besked 15/12; äldre kort spärrade, fysisk försäljning då pausad. | Vissa e-postadresser berörs; IMY-anmälan enligt Granit. | Okänt | [Kundbesked](https://help.granit.com/sv-SE/support/solutions/articles/103000005483-viktig-information-om-presentkort) |
 | Granngården | SE | M · SE | Köp, inlösen och saldo stoppade vid kontroll 9/12. | Okänt | Okänt | [Medieuppgift](https://ehandel.dk/gavekortsstop-hos-svenske-e-handlere-efter-retain24-angreb/); [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
 | Guldfynd | SE | K · SE | Traditionella kort kan inte köpas på nätet enligt kundservice; digitala kort anges tillgängliga i butik. Status för gamla kort okänd. | Okänt | Okänt | [Kundbesked](https://www.guldfynd.se/kundtjanst/information-om-vara-produkter/); [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
 | Hallbergs Guld | SE | M · SE | Presentkortssidan gav fel vid kontroll 9/12. | Okänt | Okänt | [Medieuppgift](https://ehandel.dk/gavekortsstop-hos-svenske-e-handlere-efter-retain24-angreb/); [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
@@ -109,7 +110,7 @@ Källor: [Jula](https://www.jula.se/kundservice/796-information-om-sakerhetsinci
 | Nordstan | – | K · SE | Köp, inlösen och saldokontroll av köpcentrumkort stoppade; preliminär återstart januari 2027, enligt besked 17/12. | Okänt | Okänt | [Kundbesked](https://www.nordstan.se/sv/artikel/uppdatering-nordstans-presentkort) |
 | Norli | – | M · NO | Digital försäljning återupptogs kortvarigt men stängdes igen enligt uppgift 14/12. | Okänt | Normal decemberförsäljning 5–10 mn NOK enligt företagets marknadschef; faktisk förlust okänd. | [Medieuppgift](https://www.aftenposten.no/okonomi/i/g30Pp1/ti-dager-til-jul-gavekorttroebbelet-fortsetter) |
 | Outland | – | M · NO | Berörd enligt norsk mediebevakning 8/12; individuell återställning okänd. | Okänt | Okänt | [Medieuppgift](https://www.aftenposten.no/okonomi/i/1vB9JB/gavekortleverandoer-er-rammet-av-hackerangrep-paavirker-hele-skandinavia) |
-| Panduro Hobby | SE, NO, DK | K · SE | Nya digitala kort kan säljas; inlösen i fysisk butik. Äldre kort före 11/12 fortsatt blockerade enligt kundservice. | Okänt | Negativ försäljningspåverkan enligt SvD 30/12; belopp okänt. | [Kundbesked](https://panduro.com/sv-se/customer-service/presentkort); [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
+| Panduro Hobby | SE, NO, DK | K · SE | Nya digitala kort kan säljas; inlösen i fysisk butik. Äldre kort före 11/12 fortsatt blockerade enligt kundservice. | Okänt | Cirka 85 % minskad presentkortsförsäljning enligt SvD 30/12; belopp okänt. | [Kundbesked](https://panduro.com/sv-se/customer-service/presentkort); [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
 | Partioaitta | FI | K · FI | Eget störningsbesked; saldokontroll beskriven som tillgänglig. | Möjligt exponerade e-postadresser, telefonnummer och meddelanden; anmälan till finsk tillsyn enligt företaget. | Okänt | [Kundbesked](https://www.partioaitta.fi/asiakaspalvelu/lahjakortti/specialhairiotiedote/); [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
 | Plantagen | SE | G | Äldre kort listade 21/12; individuell aktuell status okänd. | Okänt | Okänt | [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
 | Plantasjen | NO | G | Äldre kort listade 21/12; individuell aktuell status okänd. | Okänt | Okänt | [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
@@ -212,7 +213,7 @@ Följande namn är sökspår, **inte** fastställda drabbade kunder. Den histori
 
 Källor: [Retain 24 Sverige AB:s bokslut, Allabolag](https://www.allabolag.se/bokslut/retain-24-sverige-ab/johanneshov/datautveckling-systemutveckling-programutveckling/2K22BEKI5YDOJ), [Awardits årsredovisning 2024, not 4, s. 39](https://awardit.com/wp-content/uploads/2025/04/Awardit-Group-AR-2024.pdf#page=40), [Awardits förvärvsmeddelande 1 oktober 2019](https://view.news.eu.nasdaq.com/view?id=b23208a5a7c7fb4853345d4817d390d2e&lang=sv), [Svensk Handels julrapport 2026](https://www.svenskhandel.se/rapporter/hogtider/julrapport-2026/).
 
-Gekås vd uppgav den 16 december att varuhusets normala presentkortsförsäljning i december ligger på miljonbelopp. Någon precis siffra, verifierad förlust eller uppgift om hur stor del som kan tas igen har inte offentliggjorts i den granskade källan. SvD rapporterar den 30 december att Naturkompaniet och Panduro upplevt negativ försäljningspåverkan, men anger inte belopp. [Aftonbladet, 16 december](https://www.aftonbladet.se/nyheter/a/Vx111r/ullareds-vd-om-presentkortskaoset-efter-hackerattacken-mot-retain24), [SvD, 30 december](https://www.svd.se/a/QrxeWR/problem-med-presentkort-efter-it-attack-drar-ut-pa-tiden).
+Gekås vd uppgav den 16 december att varuhusets normala presentkortsförsäljning i december ligger på miljonbelopp. Någon precis siffra, verifierad förlust eller uppgift om hur stor del som kan tas igen har inte offentliggjorts i den granskade källan. SvD rapporterar den 30 december att Naturkompaniet upplevt negativ försäljningspåverkan och att Panduro uppskattar minskningen av presentkortsförsäljningen till cirka 85 procent. Kronbelopp, jämförelseperiodens exakta avgränsning och slutlig förlust är okända. [Aftonbladet, 16 december](https://www.aftonbladet.se/nyheter/a/Vx111r/ullareds-vd-om-presentkortskaoset-efter-hackerattacken-mot-retain24), [SvD, 30 december](https://www.svd.se/a/QrxeWR/problem-med-presentkort-efter-it-attack-drar-ut-pa-tiden).
 
 Norska bokhandelskedjan Norli uppgav den 14 december att normal presentkortsförsäljning under december ligger på 5–10 mn NOK. Digital försäljning återupptogs kortvarigt men togs därefter åter ned. Detta är ett konkret historiskt jämförelsebelopp från företaget, **inte en rapporterad skada**. [Aftenposten, 14 december](https://www.aftenposten.no/okonomi/i/g30Pp1/ti-dager-til-jul-gavekorttroebbelet-fortsetter).
 
