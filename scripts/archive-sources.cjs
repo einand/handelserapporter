@@ -84,5 +84,7 @@ scan(root);
   }
   console.log('PDF archived:', result.filter(r => r.status === 'saved').length, 'of', result.length);
   for (const r of result.filter(r => r.status !== 'saved')) console.error('PDF capture failed:', r.url, r.error);
-  if (result.some(r => r.status !== 'saved')) process.exitCode = 1;
+  // External source outages must not prevent publication of verified reports.
+  // Failed captures retain metadata and are retried on the next run.
+  if (result.some(r => r.status !== 'saved')) console.warn('Some external sources could not be archived; publishing available verified PDFs.');
 })().catch(error => { console.error(error); process.exitCode = 1; });
