@@ -83,4 +83,6 @@ scan(root);
     if (updated !== current) fs.writeFileSync(filename, updated);
   }
   console.log('PDF archived:', result.filter(r => r.status === 'saved').length, 'of', result.length);
+  for (const r of result.filter(r => r.status !== 'saved')) console.error('PDF capture failed:', r.url, r.error);
+  if (result.some(r => r.status !== 'saved')) process.exitCode = 1;
 })().catch(error => { console.error(error); process.exitCode = 1; });
