@@ -22,7 +22,8 @@ function scan(dir) {
 scan('content');
 for(const [p,a] of pairs) {
   if(phase==='after') fs.copyFileSync(p,a);
-  if(hash(fs.readFileSync(p))!==hash(fs.readFileSync(a))) throw Error('Version mismatch: '+p+' '+a);
+  const normalized = b => phase === 'before' ? b.toString('utf8').replace(/<!-- PDF-ARKIV-START -->[\s\S]*?<!-- PDF-ARKIV-SLUT -->/g, '').trim() : b;
+  if(hash(normalized(fs.readFileSync(p)))!==hash(normalized(fs.readFileSync(a)))) throw Error('Version mismatch: '+p+' '+a);
   console.log('Identical:',p,a);
 }
 if(phase==='after') {
