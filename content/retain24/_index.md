@@ -1,12 +1,12 @@
 ---
 title: "Retain24 / Awardit – cyberangrepp mot presentkortssystem"
-date: 2026-12-30
+date: 2026-12-31
 description: "Verifierat händelseförlopp om dataintrånget, presentkortens tillgänglighet, berörda verksamheter och återställningen."
 ---
 
 # Cyberangrepp mot Retain24 / Awardit
 
-**Rapportversion 1.03 · 30 december 2026**
+**Rapportversion 1.04 · 31 december 2026**
 
 ## Sammanfattning
 
@@ -56,7 +56,7 @@ Källor: [Jula](https://www.jula.se/kundservice/796-information-om-sakerhetsinci
 
 ## Berörda verksamheter och återställning – kundregister
 
-**67 namngivna verksamheter eller varumärken med belagd presentkortspåverkan:** 26 med egen kundinformation (K), 24 med individuellt belagd medieuppgift (M), 17 endast via distributörens lista (G). Därtill 49 historiska och 2 övriga Awardit-kundreferenser som bevakas separat. En rad motsvarar ett namn, inte nödvändigtvis en självständig juridisk kund; exempelvis kan flera varumärken tillhöra samma koncern. Plantagen/Plantasjen redovisas under respektive listat namn, inte som två bevisat oberoende kunder. GoGift är en distributör och räknas inte som en extra kedja. Tabellen är en öppen inventering, inte ett komplett verifierat register över de cirka 130 uppgivna kunderna.
+**68 namngivna verksamheter eller varumärken med belagd presentkortspåverkan:** 27 med egen kundinformation (K), 24 med individuellt belagd medieuppgift (M), 17 endast via distributörens lista (G). Därtill 48 historiska och 2 övriga Awardit-kundreferenser som bevakas separat. En rad motsvarar ett namn, inte nödvändigtvis en självständig juridisk kund; exempelvis kan flera varumärken tillhöra samma koncern. Plantagen/Plantasjen redovisas under respektive listat namn, inte som två bevisat oberoende kunder. GoGift är en distributör och räknas inte som en extra kedja. Tabellen är en öppen inventering, inte ett komplett verifierat register över de cirka 130 uppgivna kunderna.
 
 **Källnivåer:** K = egen kundinformation; M = individuellt namngiven påverkan i media; G = kort i GoGifts sortiment omfattas. Marknader i kolumnen GoGift avser distributörens landlista, inte en verifiering av att samtliga butiker eller kort i landet är drabbade. Kundbeskedets land anges separat. Avsaknad av ny information är inte bevis på att stopp kvarstår. Datum är senaste belagda uppgift där datum finns; odaterade webbsidor granskade 30/12 2026.
 
@@ -91,6 +91,7 @@ Källor: [Jula](https://www.jula.se/kundservice/796-information-om-sakerhetsinci
 | Gekås Ullared | SE, NO | M · SE | VD bekräftade påverkan 16/12. Senare uppgift om återupptagen funktion i varuhuset behöver verifieras mot kundinformation; omfattning och status för äldre kort okända. | Okänt | Normalt miljonbelopp i december; exakt belopp/förlust okänt. | [Medieuppgift](https://www.aftonbladet.se/nyheter/a/Vx111r/ullareds-vd-om-presentkortskaoset-efter-hackerattacken-mot-retain24); [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
 | GetInspired | NO | G | Äldre kort listade 21/12; individuell aktuell status okänd. | Okänt | Okänt | [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
 | Glitter | SE, NO, FI, DK | G | Äldre kort listade 21/12; individuell aktuell status okänd. | Okänt | Okänt | [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
+| Globetrotter | – | K · DE | Enligt eget kundbesked granskat 31/12 är köp och inlösen stoppade både online och i butik; inget bindande återstartsdatum. | Okänt | Okänt | [Kundbesked](https://support.globetrotter.de/hc/de/articles/360019901720--Was-aktuell-m%C3%B6glich-ist-und-was-nicht) |
 | Granit | – | K · SE | Nya digitala kort fungerar enligt besked 15/12; äldre kort spärrade, fysisk försäljning då pausad. | Vissa e-postadresser berörs; IMY-anmälan enligt Granit. | Okänt | [Kundbesked](https://help.granit.com/sv-SE/support/solutions/articles/103000005483-viktig-information-om-presentkort) |
 | Granngården | SE | M · SE | Köp, inlösen och saldo stoppade vid kontroll 9/12. | Okänt | Okänt | [Medieuppgift](https://ehandel.dk/gavekortsstop-hos-svenske-e-handlere-efter-retain24-angreb/); [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
 | Guldfynd | SE | K · SE | Traditionella kort kan inte köpas på nätet enligt kundservice; digitala kort anges tillgängliga i butik. Status för gamla kort okänd. | Okänt | Okänt | [Kundbesked](https://www.guldfynd.se/kundtjanst/information-om-vara-produkter/); [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
@@ -162,7 +163,6 @@ Följande namn är sökspår, **inte** fastställda drabbade kunder. Den histori
 | Filippa K | [Historisk Retain24-referens](https://retain24.com/clients-and-partners/) | Okänt |
 | Fotografiska | [Historisk Retain24-referens](https://retain24.com/clients-and-partners/) | Okänt |
 | Fredrik & Louisa | [Historisk Retain24-referens](https://retain24.com/clients-and-partners/) | Okänt |
-| Globetrotter | [Historisk Retain24-referens](https://retain24.com/clients-and-partners/) | Okänt |
 | Golf Plaisir | [Historisk Retain24-referens](https://retain24.com/clients-and-partners/) | Okänt |
 | Gustavsvik | [Historisk Retain24-referens](https://retain24.com/clients-and-partners/) | Okänt |
 | Gärdin & Persson | [Historisk Retain24-referens](https://retain24.com/clients-and-partners/) | Okänt |
