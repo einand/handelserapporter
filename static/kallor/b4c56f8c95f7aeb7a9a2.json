@@ -1,0 +1,7 @@
+{
+  "id": "b4c56f8c95f7aeb7a9a2",
+  "url": "https://pages.optimizely.com/rs/947-RKE-048/images/Security%20Incident%20Report%20-%20Optimizely%20Web%20Experimentation%20-%20Nov%2017%202026.pdf",
+  "captured_at": "2026-12-31T15:25:31.448Z",
+  "status": "failed",
+  "error": "page.goto: Download is starting\nCall log:\n  - navigating to \"https://pages.optimizely.com/rs/947-RKE-048/images/Security%20Incident%20Report%20-%20Optimizely%20Web%20Experimentation%20-%20Nov%2017%202026.pdf\", waiting until \"domcontentloaded\"\n"
+}
