@@ -1,7 +1,7 @@
 {
   "id": "b6e25351df538f83532c",
   "url": "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites/",
-  "captured_at": "2027-01-01T09:41:40.909Z",
+  "captured_at": "2027-01-01T12:49:48.006Z",
   "status": "failed",
   "http_status": 403,
   "error": "HTTP 403"
