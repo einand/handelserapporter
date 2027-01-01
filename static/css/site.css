@@ -51,3 +51,18 @@
  #organisationstabell code{font-size:11px}
  .footerinner{flex-direction:column}
 }
+
+/* Keep wide report tables readable on touch screens and narrow desktop panes. */
+.prose table{display:block;width:100%;max-width:100%;overflow-x:auto;table-layout:auto}
+.prose table th,.prose table td{min-width:110px;overflow-wrap:normal;word-break:normal;white-space:normal}
+.prose table th:first-child,.prose table td:first-child{min-width:150px}
+.prose table a{overflow-wrap:break-word;word-break:normal}
+.prose table td:nth-child(4){min-width:220px}
+@media(max-width:1200px){
+ .document-layout{grid-template-columns:minmax(0,1fr);gap:18px}
+ .sidebar{position:static;max-height:none;overflow:visible}
+ .mobile-toc{display:block;background:#fff;border:1px solid var(--line);border-radius:10px}
+ .mobile-toc summary{cursor:pointer;min-height:48px;padding:12px 16px;font-weight:700}
+ .mobile-toc nav{padding:0 16px 16px;max-height:50vh;overflow:auto}
+ .desktop-toc{display:none}
+}
