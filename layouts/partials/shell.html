@@ -4,7 +4,12 @@
 <meta name="theme-color" content="#101a2b"><meta name="color-scheme" content="light">
 <title>{{ if .IsHome }}Händelserapporter{{ else }}{{ .Title }} · Händelserapporter{{ end }}</title>
 <meta name="description" content="Källgranskade, versionshanterade händelserapporter.">
-<link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+{{ $siteCSS := resources.FromString "css/site.css" (readFile "static/css/site.css") | fingerprint "sha256" }}
+<link rel="stylesheet" href="{{ $siteCSS.RelPermalink }}">
+{{ if not .IsHome }}
+{{ $tablesJS := resources.FromString "js/report-tables.js" (readFile "static/js/report-tables.js") | fingerprint "sha256" }}
+<script defer src="{{ $tablesJS.RelPermalink }}"></script>
+{{ end }}
 </head><body>
 <a class="skip" href="#innehall">Hoppa till innehåll</a>
 <header class="topbar"><div class="wrap topinner"><a class="brand" href="{{ "" | relURL }}"><span class="mark">H</span><span>HÄNDELSE<span class="brand-light">RAPPORTER</span></span></a><nav class="primary-nav" aria-label="Huvudmeny"><a href="{{ "" | relURL }}">Översikt</a>{{ range .Site.Home.Sections }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}<a href="https://github.com/einand/handelserapporter">GitHub ↗</a></nav></div></header>
