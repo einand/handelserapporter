@@ -1,20 +1,20 @@
 ---
 title: "Retain24 / Awardit – cyberangrepp mot presentkortssystem"
-date: 2026-12-31
+date: 2027-01-01
 description: "Verifierat händelseförlopp om dataintrånget, presentkortens tillgänglighet, berörda verksamheter och återställningen."
 ---
 
 # Cyberangrepp mot Retain24 / Awardit
 
-**Rapportversion 1.07 · 31 december 2026**
+**Rapportversion 1.08 · 1 januari 2027**
 
 ## Sammanfattning
 
-Retain24, som tillhandahåller presentkortssystem inom Awardit, drabbades av ett dataintrång i slutet av november 2026. Sedan den 1 december har köp, inlösen och saldokontroller för många presentkort varit störda. Den 31 december har störningen pågått i cirka 30 dygn räknat från den första dokumenterade driftstörningen. Delar av systemet fungerar åter, men många tidigare utfärdade kort måste få nya koder innan de kan användas.
+Retain24, som tillhandahåller presentkortssystem inom Awardit, drabbades av ett dataintrång i slutet av november 2026. Sedan den 1 december har köp, inlösen och saldokontroller för många presentkort varit störda. Den 1 januari har störningen pågått i cirka 31 dygn räknat från den första dokumenterade driftstörningen. Delar av systemet fungerar åter, men många tidigare utfärdade kort måste få nya koder innan de kan användas.
 
 Omkring 130 butikskedjor uppges använda Retain24. Detta beskriver leverantörens uppgivna kundbas, inte ett självständigt verifierat antal drabbade kedjor eller dataintrång hos varje kund. Händelsen har påverkat julhandeln i flera länder. [Aftonbladet, 3 december](https://www.aftonbladet.se/minekonomi/a/pMAKqo/presentkort-oanvandbara-efter-hackerattack), [Sveriges Radio, Ekot](https://www.sverigesradio.se/artikel/presentkort-fortsatt-obrukbara-efter-it-attack), [Cash IT](https://status.cash-it.se/).
 
-**Driftstatus:** delvis återställd. Nordstan anger preliminärt januari 2027 för sin presentkortstjänst. Dormy uppger den 30 december att en utbytestjänst planeras att lanseras stegvis i början av januari. Burlöv Center anger preliminärt försäljning den 5 januari och betalning i butik den 15 januari, beroende på tester. GoGift anger sedan 30 december januari 2027 för kodbyte, jämfört med december i beskedet 21 december. Cash IT klassificerar fortfarande sin Retain24-integration som Major Outage den 30 december. Inget exakt datum för full återställning av hela leverantörens system är känt.
+**Driftstatus:** delvis återställd. Nordstan anger preliminärt januari 2027 för sin presentkortstjänst. Dormy uppger den 30 december att en utbytestjänst planeras att lanseras stegvis i början av januari. Burlöv Center anger preliminärt försäljning den 5 januari och betalning i butik den 15 januari, beroende på tester. GoGift anger sedan 30 december januari 2027 för kodbyte, jämfört med december i beskedet 21 december. Cash IT klassificerar fortfarande sin Retain24-integration som Major Outage den 1 januari. Inget exakt datum för full återställning av hela leverantörens system är känt.
 
 ## Händelseförlopp
 
@@ -43,6 +43,7 @@ Omkring 130 butikskedjor uppges använda Retain24. Detta beskriver leverantören
 | Ny produktionsmiljö | Har etablerats enligt företagens kundinformation; övervakning och säkerhetskontroller har förstärkts. |
 | Tidigare utfärdade presentkort | Berörda koder ska ersättas med nya, som säkerhetsåtgärd. Exakt omfattning varierar mellan handlare. |
 | Utbytestjänst | Under utveckling. Dormy beskriver BankID-baserat kodbyte av fysiska kort och stegvis lansering i början av januari. Den 30/12 meddelade Dormy att planerat automatiskt byte av digitala koder vecka 51 inte genomförts; även dessa ska bytas via portalen. |
+| Verifiering vid kodbyte | Blomsterlandet beskriver BankID eller annan stödd e-legitimation, befintlig kod och eventuell PIN samt i vissa fall foto eller kvitto. Tillgång till ursprunglig kontaktkanal kan underlätta digital verifiering. Externa säkerhetsexperter medverkar i kontrollerna enligt företaget. Tjänsten är ännu inte bekräftat öppnad. [Kundbesked](https://www.blomsterlandet.se/presentkort/Aktuell-information) |
 | Intrångspunkt, sårbarhet, CVE och angripare | Okänt. |
 | Exfiltration av full databas eller presentkortskoder | Okänt; kravet på kodbyte är inte i sig bevis på att koder kopierats. |
 | Manipulerade saldon eller inlösta kort av obehöriga | Okänt. |
@@ -74,7 +75,7 @@ Källor: [Jula](https://www.jula.se/kundservice/796-information-om-sakerhetsinci
 | Arken Zoo | – | M · SE | Presentkortshantering på nätet pausad vid kontroll 9/12. | Okänt | Okänt | [Medieuppgift](https://ehandel.dk/gavekortsstop-hos-svenske-e-handlere-efter-retain24-angreb/) |
 | Bengans | – | M · SE | Nätköp blockerade vid kontroll 9/12. | Okänt | Okänt | [Medieuppgift](https://ehandel.dk/gavekortsstop-hos-svenske-e-handlere-efter-retain24-angreb/) |
 | Bik Bok | SE, NO, FI | M · NO; SE | Varner uppgav 14/12 att fysisk försäljning och inlösen återupptagits, men nätproblem kvarstod i Norge. Störning observerad i Sverige 9/12. | Okänt | Okänt | [Medieuppgift](https://www.aftenposten.no/okonomi/i/g30Pp1/ti-dager-til-jul-gavekorttroebbelet-fortsetter); [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
-| Blomsterlandet | – | K · SE | Nya fysiska kort från 11/12 och digitala från 21/12 kan användas i butik; äldre kort behöver ny kod. | Kontaktuppgifter och i vissa fall hälsningar berörs. | Okänt | [Kundbesked](https://www.blomsterlandet.se/presentkort/Aktuell-information) |
+| Blomsterlandet | – | K · SE | Nya fysiska kort från 11/12 och digitala från 21/12 kan användas i butik; äldre kort behöver ny kod; saldo för spärrade kort och nätbetalning otillgängliga. Kodbyte planeras i januari, utan kundspecifikt datum. | Kontaktuppgifter och i vissa fall hälsningar berörs. | Okänt | [Kundbesked](https://www.blomsterlandet.se/presentkort/Aktuell-information) |
 | Bokus | SE | M · SE | Köp och användning av presentkort stoppade vid kontroll 9/12. | Okänt | Okänt | [Medieuppgift](https://ehandel.dk/gavekortsstop-hos-svenske-e-handlere-efter-retain24-angreb/); [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
 | Burlöv Center | – | K · SE | Preliminärt återupptagen försäljning 5/1 2027, betalning i butik 15/1; saldokontroll utan datum. Beroende av tester. | Okänt | Okänt | [Kundbesked](https://www.burlovcenter.se/) |
 | Bygghemma | – | M · SE | Presentkortshantering på nätet pausad vid kontroll 9/12. | Okänt | Okänt | [Medieuppgift](https://ehandel.dk/gavekortsstop-hos-svenske-e-handlere-efter-retain24-angreb/) |
@@ -121,7 +122,7 @@ Källor: [Jula](https://www.jula.se/kundservice/796-information-om-sakerhetsinci
 | Rusta | – | M · SE | Köp och inlösen på nätet och i butik stoppade vid kontroll 9/12 i Sverige; även Finland namnges av [Yle](https://yle.fi/a/74-20261628). | Okänt | Okänt | [Medieuppgift](https://ehandel.dk/gavekortsstop-hos-svenske-e-handlere-efter-retain24-angreb/) |
 | Scandinavian Photo | – | K · SE | Köp och inlösen i fysisk butik fungerar enligt kundservice, nätfunktioner blockerade. | Okänt | Okänt | [Kundbesked](https://www.scandinavianphoto.se/kundservice) |
 | Siba-huset | – | K · SE | Försäljning, användning och förlängning spärrade enligt kundbesked; tidigare måldatum 18/12 ej verifierat som uppnått. | Okänt | Okänt | [Kundbesked](https://www.sibahuset.se/blank) |
-| SkiStar | – | K · SE | Försäljning pausad enligt kundinformation; äldre kort behöver bytas, fysiska kort kan växlas i butik. | Okänt | Okänt | [Kundbesked](https://www.skistar.com/sv/inspiration/presentkort/aktuell-information/) |
+| SkiStar | – | K · SE | Besked 29/12: nyförsäljning pausad; digitala kort ersätts via kontakt med kundservice, fysiska i SkiStarshop eller Concept Store (utgångna via kundservice). Ersättningskort fungerar online och på plats med ursprunglig giltighetstid. | Okänt | Okänt | [Kundbesked](https://www.skistar.com/sv/inspiration/presentkort/aktuell-information/) |
 | Skopunkten | SE, NO | G | Äldre kort listade 21/12; individuell aktuell status okänd. | Okänt | Okänt | [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
 | Smycka | SE | K · SE | Inlösenproblem enligt kedjans egen webbplats. | Okänt | Okänt | [Kundbesked](https://www.smycka.se/); [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
 | Stadium | SE, FI | K · SE | Besked 29/12: nya kort kan köpas på nätet; fysisk försäljning ännu inte återställd. Nya kort från återstarten kan användas i butik; kodbyte för äldre kort planeras i början av januari. | Okänt | Okänt | [Kundbesked](https://www.stadium.se/om-stadium/presentkort); [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
