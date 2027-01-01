@@ -6,7 +6,7 @@ description: "Verifierat händelseförlopp om dataintrånget, presentkortens til
 
 # Cyberangrepp mot Retain24 / Awardit
 
-**Rapportversion 1.08 · 1 januari 2027**
+**Rapportversion 1.09 · 1 januari 2027**
 
 ## Sammanfattning
 
@@ -59,7 +59,7 @@ Källor: [Jula](https://www.jula.se/kundservice/796-information-om-sakerhetsinci
 
 ## Berörda verksamheter och återställning – kundregister
 
-**69 namngivna verksamheter eller varumärken med belagd presentkortspåverkan:** 27 med egen kundinformation (K), 25 med individuellt belagd medieuppgift (M), 17 endast via distributörens lista (G). Därtill 47 historiska och 2 övriga Awardit-kundreferenser som bevakas separat. En rad motsvarar ett namn, inte nödvändigtvis en självständig juridisk kund; exempelvis kan flera varumärken tillhöra samma koncern. Plantagen/Plantasjen redovisas under respektive listat namn, inte som två bevisat oberoende kunder. GoGift är en distributör och räknas inte som en extra kedja. Tabellen är en öppen inventering, inte ett komplett verifierat register över de cirka 130 uppgivna kunderna.
+**70 namngivna verksamheter eller varumärken med belagd presentkortspåverkan:** 28 med egen kundinformation (K), 25 med individuellt belagd medieuppgift (M), 17 endast via distributörens lista (G). Därtill 46 historiska och 2 övriga Awardit-kundreferenser som bevakas separat. En rad motsvarar ett namn, inte nödvändigtvis en självständig juridisk kund; exempelvis kan flera varumärken tillhöra samma koncern. Plantagen/Plantasjen redovisas under respektive listat namn, inte som två bevisat oberoende kunder. GoGift är en distributör och räknas inte som en extra kedja. Tabellen är en öppen inventering, inte ett komplett verifierat register över de cirka 130 uppgivna kunderna.
 
 **Källnivåer:** K = egen kundinformation; M = individuellt namngiven påverkan i media; G = kort i GoGifts sortiment omfattas. Marknader i kolumnen GoGift avser distributörens landlista, inte en verifiering av att samtliga butiker eller kort i landet är drabbade. Kundbeskedets land anges separat. Avsaknad av ny information är inte bevis på att stopp kvarstår. Datum är senaste belagda uppgift där datum finns; odaterade webbsidor granskade 30/12 2026.
 
@@ -111,6 +111,7 @@ Källor: [Jula](https://www.jula.se/kundservice/796-information-om-sakerhetsinci
 | Mio | SE | K · SE | Köp och inlösen påverkade enligt egen presentkortsinformation. | Okänt | Okänt | [Kundbesked](https://www.mio.se/presentkort); [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
 | My Fashion | SE, NO, FI | G | Äldre kort listade 21/12; individuell aktuell status okänd. | Okänt | Okänt | [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
 | Naturkompaniet | SE | K · SE | Kort utfärdade före 14/12 spärrade för användning i nät- och fysisk butik enligt egen kundservice. | Okänt | Negativ försäljningspåverkan enligt SvD 30/12; belopp okänt. | [Kundbesked](https://support.naturkompaniet.se/hc/sv/articles/360017583119-Delbetala-med-presentkort); [GoGift](https://support.gogift.com/sv/article/3d2e73-retain24-awardit-driftstatus) |
+| NetOnNet | – | K · SE | Kundbesked granskat 1/1: digitala kort säljs online, men betalning och saldokontroll är otillgängliga även för nyköpta kort. Vissa äldre kort kan behöva ny kod. | Personuppgiftshändelse hos leverantören; berörda informeras via e-post enligt företaget. | Okänt | [Kundbesked](https://www.netonnet.se/content/customerservice/betalsatt) |
 | Nordstan | – | K · SE | Köp, inlösen och saldokontroll av köpcentrumkort stoppade; preliminär återstart januari 2027, enligt besked 17/12. | Okänt | Okänt | [Kundbesked](https://www.nordstan.se/sv/artikel/uppdatering-nordstans-presentkort) |
 | Norli | – | M · NO | Digital försäljning återupptogs kortvarigt men stängdes igen enligt uppgift 14/12. | Okänt | Normal decemberförsäljning 5–10 mn NOK enligt företagets marknadschef; faktisk förlust okänd. | [Medieuppgift](https://www.aftenposten.no/okonomi/i/g30Pp1/ti-dager-til-jul-gavekorttroebbelet-fortsetter) |
 | Outland | – | M · NO | Berörd enligt norsk mediebevakning 8/12; individuell återställning okänd. | Okänt | Okänt | [Medieuppgift](https://www.aftenposten.no/okonomi/i/1vB9JB/gavekortleverandoer-er-rammet-av-hackerangrep-paavirker-hele-skandinavia) |
@@ -182,7 +183,6 @@ Följande namn är sökspår, **inte** fastställda drabbade kunder. Den histori
 | Mind the Body | [Historisk Retain24-referens](https://retain24.com/clients-and-partners/) | Okänt |
 | Morris | [Historisk Retain24-referens](https://retain24.com/clients-and-partners/) | Okänt |
 | Møbelringen | [Historisk Retain24-referens](https://retain24.com/clients-and-partners/) | Okänt |
-| NetOnNet | [Historisk Retain24-referens](https://retain24.com/clients-and-partners/) | Okänt |
 | Nilson Group | [Historisk Retain24-referens](https://retain24.com/clients-and-partners/) | Okänt |
 | Nilson Shoes | [Historisk Retain24-referens](https://retain24.com/clients-and-partners/) | Okänt |
 | Nordic Hotels & Resorts | [Historisk Retain24-referens](https://retain24.com/clients-and-partners/) | Okänt |
