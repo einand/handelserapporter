@@ -1,7 +1,7 @@
 {
   "id": "77b99fabc91f3cda341a",
   "url": "https://www.netonnet.se/content/customerservice/betalsatt",
-  "captured_at": "2027-01-01T09:32:20.999Z",
+  "captured_at": "2027-01-01T09:41:43.134Z",
   "status": "failed",
   "http_status": 403,
   "error": "HTTP 403"
