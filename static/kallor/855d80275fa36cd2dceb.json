@@ -1,7 +1,7 @@
 {
   "id": "855d80275fa36cd2dceb",
   "url": "https://awardit.com/wp-content/uploads/2025/04/Awardit-Group-AR-2024.pdf#page=40",
-  "captured_at": "2027-01-01T03:23:18.588Z",
+  "captured_at": "2027-01-01T09:32:23.147Z",
   "status": "failed",
   "error": "page.goto: Download is starting\nCall log:\n  - navigating to \"https://awardit.com/wp-content/uploads/2025/04/Awardit-Group-AR-2024.pdf#page=40\", waiting until \"domcontentloaded\"\n"
 }
