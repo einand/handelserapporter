@@ -1,7 +1,7 @@
 {
   "id": "25db8672f7a9806b521b",
   "url": "https://securityboulevard.com/2026/11/attackers-exploit-optimizely-flaw-to-inject-malicious-javascript/",
-  "captured_at": "2026-12-31T22:23:08.737Z",
+  "captured_at": "2027-01-01T02:23:06.945Z",
   "status": "failed",
   "http_status": 403,
   "error": "HTTP 403"
